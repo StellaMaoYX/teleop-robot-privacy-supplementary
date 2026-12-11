@@ -2,9 +2,7 @@
 
 This repository contains the supplementary materials for
 
-> Evolone Shondell Layne\*, Yaxuan Mao\*, and Maya Cakmak. 2027. Revisiting Privacy Attitudes Toward Teleoperated Robots in the Era of In-Home Humanoids. In *Proceedings of the 2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27)*. ACM. https://doi.org/10.1145/3833868.3874517
-
-\* Equal contribution.
+> Evolone Layne, Yaxuan Mao, and Maya Cakmak. 2027. Revisiting Privacy Attitudes Toward Teleoperated Robots in the Era of In-Home Humanoids. In *Proceedings of the 2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27)*. ACM. https://doi.org/10.1145/3833868.3874517
 
 
 The paper reports (1) a review of privacy safeguards documented for commercially available robots and (2) two online surveys (N = 40 each, U.S. adults recruited through Prolific) on concerns about teleoperated humanoid robots in the home and on how far different safeguards address those concerns.
@@ -33,7 +31,7 @@ The paper reports (1) a review of privacy safeguards documented for commercially
 ```
 ## Safeguard review
 
-`safeguards.csv` lists all 90 safeguards coded in Section 4, documented for 18 of the 21 robots we searched. Columns:
+`safeguards.csv` lists all 90 safeguards coded in Section 4, documented for 18 of the 21 robots we searched. The submitted version of the paper reported 99 safeguards. That count came from our coding sheet, which had 99 rows, 9 of them empty placeholders; the camera-ready version reports the 90 actual safeguards. Columns:
 
 | Column | Description |
 |---|---|
@@ -76,7 +74,7 @@ If you use these materials, please cite the paper:
 
 ```bibtex
 @inproceedings{layne2027revisiting,
-  author    = {Layne, Evolone Shondell and Mao, Yaxuan and Cakmak, Maya},
+  author    = {Layne, Evolone and Mao, Yaxuan and Cakmak, Maya},
   title     = {Revisiting Privacy Attitudes Toward Teleoperated Robots in the Era of In-Home Humanoids},
   booktitle = {Proceedings of the 2027 ACM/IEEE International Conference on Human-Robot Interaction},
   series    = {HRI '27},
@@ -92,4 +90,4 @@ Data and documents are released under CC BY 4.0 (`LICENSE-DATA`). Code in `analy
 
 ## Contact
 
-Evolone Shondell Layne (evolone@cs.washington.edu) and Yaxuan (Stella) Mao (stellayx@uw.edu), University of Washington.
+Evolone Layne (evolone@cs.washington.edu) and Yaxuan (Stella) Mao (stellayx@uw.edu), University of Washington.

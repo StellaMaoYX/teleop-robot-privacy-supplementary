@@ -3,7 +3,7 @@ message: "If you use these materials, please cite the paper below."
 title: "Supplementary materials for: Revisiting Privacy Attitudes Toward Teleoperated Robots in the Era of In-Home Humanoids"
 authors:
   - family-names: Layne
-    given-names: Evolone Shondell
+    given-names: Evolone
     affiliation: University of Washington
     orcid: "https://orcid.org/0009-0000-0251-2454"
   - family-names: Mao
@@ -20,7 +20,7 @@ preferred-citation:
   title: "Revisiting Privacy Attitudes Toward Teleoperated Robots in the Era of In-Home Humanoids"
   authors:
     - family-names: Layne
-      given-names: Evolone Shondell
+      given-names: Evolone
     - family-names: Mao
       given-names: Yaxuan
     - family-names: Cakmak
