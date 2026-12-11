@@ -90,4 +90,4 @@ Data and documents are released under CC BY 4.0 (`LICENSE-DATA`). Code in `analy
 
 ## Contact
 
-Yaxuan Mao (stellayx@uw.edu) and Evolone Shondell Layne (evolone@cs.washington.edu), University of Washington.
+Evolone Shondell Layne (evolone@cs.washington.edu) and Yaxuan (Stella) Mao (stellayx@uw.edu), University of Washington.
