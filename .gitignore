@@ -1,0 +1,6 @@
+# Raw survey responses must never be committed (consent: raw responses not shared)
+*.xlsx
+*raw*.csv
+RAW_*.csv
+__pycache__/
+.DS_Store
