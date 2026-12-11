@@ -2,7 +2,7 @@
 
 This repository contains the supplementary materials for
 
-> Evolone Layne, Yaxuan Mao, and Maya Cakmak. 2027. Revisiting Privacy Attitudes Toward Teleoperated Robots in the Era of In-Home Humanoids. In *Proceedings of the 2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27)*. ACM. https://doi.org/10.1145/3833868.3874517
+> Evolone Layne*, Yaxuan Mao*, and Maya Cakmak. 2027. Revisiting Privacy Attitudes Toward Teleoperated Robots in the Era of In-Home Humanoids. In *Proceedings of the 2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27)*. ACM. https://doi.org/10.1145/3833868.3874517
 
 
 The paper reports (1) a review of privacy safeguards documented for commercially available robots and (2) two online surveys (N = 40 each, U.S. adults recruited through Prolific) on concerns about teleoperated humanoid robots in the home and on how far different safeguards address those concerns.
