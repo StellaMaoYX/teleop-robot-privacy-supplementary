@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite the paper below."
+title: "Supplementary materials for: Revisiting Privacy Attitudes Toward Teleoperated Robots in the Era of In-Home Humanoids"
+authors:
+  - family-names: Layne
+    given-names: Evolone Shondell
+    affiliation: University of Washington
+    orcid: "https://orcid.org/0009-0000-0251-2454"
+  - family-names: Mao
+    given-names: Yaxuan
+    affiliation: University of Washington
+    orcid: "https://orcid.org/0000-0002-9258-1169"
+  - family-names: Cakmak
+    given-names: Maya
+    affiliation: University of Washington
+    orcid: "https://orcid.org/0000-0001-8457-6610"
+license: CC-BY-4.0
+preferred-citation:
+  type: conference-paper
+  title: "Revisiting Privacy Attitudes Toward Teleoperated Robots in the Era of In-Home Humanoids"
+  authors:
+    - family-names: Layne
+      given-names: Evolone Shondell
+    - family-names: Mao
+      given-names: Yaxuan
+    - family-names: Cakmak
+      given-names: Maya
+  collection-title: "Proceedings of the 2027 ACM/IEEE International Conference on Human-Robot Interaction (HRI '27)"
+  publisher:
+    name: ACM
+  year: 2027

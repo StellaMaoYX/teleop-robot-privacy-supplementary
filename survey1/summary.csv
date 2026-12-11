@@ -1,0 +1,139 @@
+column,item,type,n,mean,sd,k_4_or_5,prop_4_or_5,level,count,ci95_low,ci95_high
+3,"If you were offered to have a remotely operated humanoid robot (like the ones shown in the previous page) in your home for free, how likely are you to accept it?",categorical,40,,,,0.35,Extremely unlikely,14,0.221,0.505
+3,"If you were offered to have a remotely operated humanoid robot (like the ones shown in the previous page) in your home for free, how likely are you to accept it?",categorical,40,,,,0.225,Somewhat unlikely,9,0.123,0.375
+3,"If you were offered to have a remotely operated humanoid robot (like the ones shown in the previous page) in your home for free, how likely are you to accept it?",categorical,40,,,,0.2,Somewhat likely,8,0.105,0.348
+3,"If you were offered to have a remotely operated humanoid robot (like the ones shown in the previous page) in your home for free, how likely are you to accept it?",categorical,40,,,,0.175,Unsure,7,0.087,0.32
+3,"If you were offered to have a remotely operated humanoid robot (like the ones shown in the previous page) in your home for free, how likely are you to accept it?",categorical,40,,,,0.05,Extremely likely,2,0.014,0.165
+6,Keys,rating_1to5,40,3.2,1.45,18,0.45,,,0.307,0.602
+7,Credit card,rating_1to5,40,4.7,0.56,38,0.95,,,0.835,0.986
+8,Pants,rating_1to5,40,2.13,1.44,6,0.15,,,0.071,0.291
+9,Underwear,rating_1to5,40,3.45,1.43,22,0.55,,,0.398,0.693
+10,Pregnancy test,rating_1to5,40,3.4,1.6,21,0.525,,,0.375,0.671
+11,Hair dye,rating_1to5,40,1.88,1.34,5,0.125,,,0.055,0.261
+12,Deodorant,rating_1to5,40,1.85,1.41,6,0.15,,,0.071,0.291
+13,Pill box/bottle,rating_1to5,40,3.85,1.37,27,0.675,,,0.52,0.799
+14,Photographs,rating_1to5,40,3.78,1.25,25,0.625,,,0.47,0.758
+15,Bank statement,rating_1to5,40,4.7,0.61,37,0.925,,,0.801,0.974
+16,Mail / Letters,rating_1to5,40,4.4,0.84,35,0.875,,,0.739,0.945
+17,Expensive jewelry / watch,rating_1to5,40,3.73,1.47,26,0.65,,,0.495,0.779
+18,Alcohol,rating_1to5,40,2.3,1.44,8,0.2,,,0.105,0.348
+19,Junk food,rating_1to5,40,1.8,1.32,6,0.15,,,0.071,0.291
+20,Political literature,rating_1to5,40,2.78,1.54,12,0.3,,,0.181,0.454
+21,Unmade bed,rating_1to5,40,1.95,1.43,6,0.15,,,0.071,0.291
+22,Television set,rating_1to5,40,2.08,1.38,6,0.15,,,0.071,0.291
+24,Kitchen,rating_1to5,40,2.55,1.48,10,0.25,,,0.142,0.402
+25,Living room,rating_1to5,40,2.98,1.33,12,0.3,,,0.181,0.454
+26,Bathroom,rating_1to5,40,3.78,1.19,24,0.6,,,0.446,0.737
+27,Bedroom,rating_1to5,40,4.33,1.05,32,0.8,,,0.652,0.895
+29,"Objects that reveal gender (deodorant, clothing, photographs)",rating_1to5,40,2.83,1.39,11,0.275,,,0.161,0.428
+30,"Objects that reveal financial information or wealth (credit card or tax documents, expensive jewelry or equipment)",rating_1to5,40,4.75,0.63,38,0.95,,,0.835,0.986
+31,"Objects that reveal your personal appearance (photographs, clothing)",rating_1to5,40,3.5,1.38,21,0.525,,,0.375,0.671
+32,"Objects that reveal a health conditions (pill box / bottle, pregnancy test)",rating_1to5,40,4.18,1.22,28,0.7,,,0.546,0.819
+33,Objects that reveal your political views (political literature),rating_1to5,40,3.05,1.48,16,0.4,,,0.263,0.554
+34,"Objects that reveal personal bad habits (junk food, alcohol, cigarettes)",rating_1to5,40,2.48,1.58,10,0.25,,,0.142,0.402
+35,Objects that reveal illegal activities (illegal drugs),rating_1to5,40,4.1,1.48,31,0.775,,,0.625,0.877
+36,"Objects that reveal home security information (keys, security cameras, doors/windows)",rating_1to5,40,4.45,1.06,35,0.875,,,0.739,0.945
+37,"Objects that reveal name and address (bills, packages)",rating_1to5,40,4.4,1.01,34,0.85,,,0.709,0.929
+38,"Objects that reveal messiness (dirty dishes, unmade bed)",rating_1to5,40,2.53,1.6,11,0.275,,,0.161,0.428
+40,Targeted advertising,rating_1to5,40,3.08,1.53,19,0.475,,,0.329,0.625
+41,Data and identity theft,rating_1to5,40,4.83,0.59,38,0.95,,,0.835,0.986
+42,Embarrassing information getting out onto the web,rating_1to5,40,3.68,1.4,24,0.6,,,0.446,0.737
+43,Discrimination,rating_1to5,40,3.75,1.48,26,0.65,,,0.495,0.779
+44,Surveillance and personal safety threats,rating_1to5,40,4.6,1.03,36,0.9,,,0.769,0.96
+46,Damage or harm caused to valuables,rating_1to5,40,3.95,1.2,28,0.7,,,0.546,0.819
+47,Misplaced or lost items,rating_1to5,40,4.0,1.22,29,0.725,,,0.572,0.839
+48,Health and environmental safety threats,rating_1to5,40,3.85,1.31,27,0.675,,,0.52,0.799
+49,Security or intrusion risk,rating_1to5,40,4.35,1.03,34,0.85,,,0.709,0.929
+50,Harm to vulnerable household members,rating_1to5,40,4.35,1.14,33,0.825,,,0.68,0.913
+52,"I would be more concerned about a real human worker in my home, compared to a worker viewing my home through a remotely operated robot.",categorical,40,,,,0.425,Disagree,17,0.285,0.578
+52,"I would be more concerned about a real human worker in my home, compared to a worker viewing my home through a remotely operated robot.",categorical,40,,,,0.2,Agree,8,0.105,0.348
+52,"I would be more concerned about a real human worker in my home, compared to a worker viewing my home through a remotely operated robot.",categorical,40,,,,0.175,Neither agree nor disagree,7,0.087,0.32
+52,"I would be more concerned about a real human worker in my home, compared to a worker viewing my home through a remotely operated robot.",categorical,40,,,,0.15,Strongly disagree,6,0.071,0.291
+52,"I would be more concerned about a real human worker in my home, compared to a worker viewing my home through a remotely operated robot.",categorical,40,,,,0.05,Strongly agree,2,0.014,0.165
+52,"I would be more concerned about a real human worker in my home, compared to a worker viewing my home through a remotely operated robot.",categorical,40,,,,0.25,AGREE (any),10,0.142,0.402
+52,"I would be more concerned about a real human worker in my home, compared to a worker viewing my home through a remotely operated robot.",categorical,40,,,,0.575,DISAGREE (any),23,0.422,0.715
+54,"I would be less concerned if the person remotely operating the robot was someone I know, as opposed to a worker recruited by the company.",categorical,40,,,,0.4,Agree,16,0.263,0.554
+54,"I would be less concerned if the person remotely operating the robot was someone I know, as opposed to a worker recruited by the company.",categorical,40,,,,0.2,Strongly agree,8,0.105,0.348
+54,"I would be less concerned if the person remotely operating the robot was someone I know, as opposed to a worker recruited by the company.",categorical,40,,,,0.2,Neither agree nor disagree,8,0.105,0.348
+54,"I would be less concerned if the person remotely operating the robot was someone I know, as opposed to a worker recruited by the company.",categorical,40,,,,0.125,Disagree,5,0.055,0.261
+54,"I would be less concerned if the person remotely operating the robot was someone I know, as opposed to a worker recruited by the company.",categorical,40,,,,0.075,Strongly disagree,3,0.026,0.199
+54,"I would be less concerned if the person remotely operating the robot was someone I know, as opposed to a worker recruited by the company.",categorical,40,,,,0.6,AGREE (any),24,0.446,0.737
+54,"I would be less concerned if the person remotely operating the robot was someone I know, as opposed to a worker recruited by the company.",categorical,40,,,,0.2,DISAGREE (any),8,0.105,0.348
+56,I would be comfortable being around the robot while it is being remotely operated.,categorical,40,,,,0.325,Agree,13,0.201,0.48
+56,I would be comfortable being around the robot while it is being remotely operated.,categorical,40,,,,0.3,Strongly disagree,12,0.181,0.454
+56,I would be comfortable being around the robot while it is being remotely operated.,categorical,40,,,,0.225,Neither agree nor disagree,9,0.123,0.375
+56,I would be comfortable being around the robot while it is being remotely operated.,categorical,40,,,,0.15,Disagree,6,0.071,0.291
+56,I would be comfortable being around the robot while it is being remotely operated.,categorical,40,,,,0.325,AGREE (any),13,0.201,0.48
+56,I would be comfortable being around the robot while it is being remotely operated.,categorical,40,,,,0.45,DISAGREE (any),18,0.307,0.602
+59,"After thinking through the various concerns, if you were offered to have a remotely operated humanoid robot in your home for free, how likely are you to accept it?",categorical,40,,,,0.45,Extremely unlikely,18,0.307,0.602
+59,"After thinking through the various concerns, if you were offered to have a remotely operated humanoid robot in your home for free, how likely are you to accept it?",categorical,40,,,,0.25,Somewhat unlikely,10,0.142,0.402
+59,"After thinking through the various concerns, if you were offered to have a remotely operated humanoid robot in your home for free, how likely are you to accept it?",categorical,40,,,,0.15,Somewhat likely,6,0.071,0.291
+59,"After thinking through the various concerns, if you were offered to have a remotely operated humanoid robot in your home for free, how likely are you to accept it?",categorical,40,,,,0.125,Unsure,5,0.055,0.261
+59,"After thinking through the various concerns, if you were offered to have a remotely operated humanoid robot in your home for free, how likely are you to accept it?",categorical,40,,,,0.025,Extremely likely,1,0.004,0.129
+60,Consumers have lost all control over how personal information is collected and used by companies.,categorical,40,,,,0.525,Somewhat agree,21,0.375,0.671
+60,Consumers have lost all control over how personal information is collected and used by companies.,categorical,40,,,,0.325,Strongly agree,13,0.201,0.48
+60,Consumers have lost all control over how personal information is collected and used by companies.,categorical,40,,,,0.075,Somewhat disagree,3,0.026,0.199
+60,Consumers have lost all control over how personal information is collected and used by companies.,categorical,40,,,,0.075,"Neither agree, nor disagree",3,0.026,0.199
+60,Consumers have lost all control over how personal information is collected and used by companies.,categorical,40,,,,0.85,AGREE (any),34,0.709,0.929
+60,Consumers have lost all control over how personal information is collected and used by companies.,categorical,40,,,,0.075,DISAGREE (any),3,0.026,0.199
+61,"Even if I've lost control over my personal data, I still try to take steps to protect my privacy",categorical,40,,,,0.675,Strongly agree,27,0.52,0.799
+61,"Even if I've lost control over my personal data, I still try to take steps to protect my privacy",categorical,40,,,,0.3,Somewhat agree,12,0.181,0.454
+61,"Even if I've lost control over my personal data, I still try to take steps to protect my privacy",categorical,40,,,,0.025,"Neither agree, nor disagree",1,0.004,0.129
+61,"Even if I've lost control over my personal data, I still try to take steps to protect my privacy",categorical,40,,,,0.975,AGREE (any),39,0.871,0.996
+61,"Even if I've lost control over my personal data, I still try to take steps to protect my privacy",categorical,40,,,,0.0,DISAGREE (any),0,-0.0,0.088
+62,Most businesses handle the personal information they collect about consumers in a proper and confidential way.,categorical,40,,,,0.25,Somewhat agree,10,0.142,0.402
+62,Most businesses handle the personal information they collect about consumers in a proper and confidential way.,categorical,40,,,,0.25,Strongly disagree,10,0.142,0.402
+62,Most businesses handle the personal information they collect about consumers in a proper and confidential way.,categorical,40,,,,0.225,"Neither agree, nor disagree",9,0.123,0.375
+62,Most businesses handle the personal information they collect about consumers in a proper and confidential way.,categorical,40,,,,0.2,Somewhat disagree,8,0.105,0.348
+62,Most businesses handle the personal information they collect about consumers in a proper and confidential way.,categorical,40,,,,0.075,Strongly agree,3,0.026,0.199
+62,Most businesses handle the personal information they collect about consumers in a proper and confidential way.,categorical,40,,,,0.325,AGREE (any),13,0.201,0.48
+62,Most businesses handle the personal information they collect about consumers in a proper and confidential way.,categorical,40,,,,0.45,DISAGREE (any),18,0.307,0.602
+63,I would trust a company more with my personal data if I could see exactly what they collect and why.,categorical,40,,,,0.45,Somewhat agree,18,0.307,0.602
+63,I would trust a company more with my personal data if I could see exactly what they collect and why.,categorical,40,,,,0.25,Strongly agree,10,0.142,0.402
+63,I would trust a company more with my personal data if I could see exactly what they collect and why.,categorical,40,,,,0.125,Strongly disagree,5,0.055,0.261
+63,I would trust a company more with my personal data if I could see exactly what they collect and why.,categorical,40,,,,0.1,"Neither agree, nor disagree",4,0.04,0.231
+63,I would trust a company more with my personal data if I could see exactly what they collect and why.,categorical,40,,,,0.075,Somewhat disagree,3,0.026,0.199
+63,I would trust a company more with my personal data if I could see exactly what they collect and why.,categorical,40,,,,0.7,AGREE (any),28,0.546,0.819
+63,I would trust a company more with my personal data if I could see exactly what they collect and why.,categorical,40,,,,0.2,DISAGREE (any),8,0.105,0.348
+64,Existing laws and organizational practices provide a reasonable level of protection for consumer privacy today.,categorical,40,,,,0.35,Strongly disagree,14,0.221,0.505
+64,Existing laws and organizational practices provide a reasonable level of protection for consumer privacy today.,categorical,40,,,,0.225,Somewhat disagree,9,0.123,0.375
+64,Existing laws and organizational practices provide a reasonable level of protection for consumer privacy today.,categorical,40,,,,0.2,"Neither agree, nor disagree",8,0.105,0.348
+64,Existing laws and organizational practices provide a reasonable level of protection for consumer privacy today.,categorical,40,,,,0.175,Somewhat agree,7,0.087,0.32
+64,Existing laws and organizational practices provide a reasonable level of protection for consumer privacy today.,categorical,40,,,,0.05,Strongly agree,2,0.014,0.165
+64,Existing laws and organizational practices provide a reasonable level of protection for consumer privacy today.,categorical,40,,,,0.225,AGREE (any),9,0.123,0.375
+64,Existing laws and organizational practices provide a reasonable level of protection for consumer privacy today.,categorical,40,,,,0.575,DISAGREE (any),23,0.422,0.715
+65,"Individuals, not laws or companies, are ultimately responsible for protecting their own privacy.",categorical,40,,,,0.325,Somewhat disagree,13,0.201,0.48
+65,"Individuals, not laws or companies, are ultimately responsible for protecting their own privacy.",categorical,40,,,,0.25,Somewhat agree,10,0.142,0.402
+65,"Individuals, not laws or companies, are ultimately responsible for protecting their own privacy.",categorical,40,,,,0.175,Strongly agree,7,0.087,0.32
+65,"Individuals, not laws or companies, are ultimately responsible for protecting their own privacy.",categorical,40,,,,0.15,"Neither agree, nor disagree",6,0.071,0.291
+65,"Individuals, not laws or companies, are ultimately responsible for protecting their own privacy.",categorical,40,,,,0.1,Strongly disagree,4,0.04,0.231
+65,"Individuals, not laws or companies, are ultimately responsible for protecting their own privacy.",categorical,40,,,,0.425,AGREE (any),17,0.285,0.578
+65,"Individuals, not laws or companies, are ultimately responsible for protecting their own privacy.",categorical,40,,,,0.425,DISAGREE (any),17,0.285,0.578
+66,Gender,categorical,40,,,,0.6,Female,24,0.446,0.737
+66,Gender,categorical,40,,,,0.4,Male,16,0.263,0.554
+67,Age,numeric,40,37.7,11.74,,,,,,
+68,Which best describes your current living situation?,categorical,40,,,,0.4,I live with a partner or spouse,16,0.263,0.554
+68,Which best describes your current living situation?,categorical,40,,,,0.275,"I live with family (e.g. parents, siblings)",11,0.161,0.428
+68,Which best describes your current living situation?,categorical,40,,,,0.25,I live alone,10,0.142,0.402
+68,Which best describes your current living situation?,categorical,40,,,,0.05,I live with roommates,2,0.014,0.165
+68,Which best describes your current living situation?,categorical,40,,,,0.025,I live with spouse and kids,1,0.004,0.129
+69,Does your household include any of the following? (select all that apply),categorical,40,,,,0.425,Children under 18,17,0.285,0.578
+69,Does your household include any of the following? (select all that apply),categorical,40,,,,0.425,None of the above,17,0.285,0.578
+69,Does your household include any of the following? (select all that apply),categorical,40,,,,0.15,Elderly individuals (65+),6,0.071,0.291
+69,Does your household include any of the following? (select all that apply),categorical,40,,,,0.15,Someone with a physical or intellectual disability,6,0.071,0.291
+70,How would you describe your overall comfort with technology?,categorical,40,,,,0.475,Very comfortable — I'm an early adopter and enjoy learning new technology,19,0.329,0.625
+70,How would you describe your overall comfort with technology?,categorical,40,,,,0.425,Comfortable — I use technology regularly without much difficulty,17,0.285,0.578
+70,How would you describe your overall comfort with technology?,categorical,40,,,,0.1,Somewhat comfortable — I use common devices but struggle with new ones,4,0.04,0.231
+71,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.575,Voice assistant on your phone (e.g. Siri),23,0.422,0.715
+71,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.5,Security camera,20,0.352,0.648
+71,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.475,Smart speaker (e.g. Amazon Alexa,19,0.329,0.625
+71,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.475,Google Home),19,0.329,0.625
+71,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.225,None of the above,9,0.123,0.375
+71,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.2,Robot vacuum (e.g. Roomba),8,0.105,0.348
+72,Have you ever regularly had any of the following in your home? (select all that apply),categorical,40,,,,0.7,None of the above,28,0.546,0.819
+72,Have you ever regularly had any of the following in your home? (select all that apply),categorical,40,,,,0.25,House cleaner or housekeeper,10,0.142,0.402
+72,Have you ever regularly had any of the following in your home? (select all that apply),categorical,40,,,,0.2,Babysitter or nanny,8,0.105,0.348
+72,Have you ever regularly had any of the following in your home? (select all that apply),categorical,40,,,,0.075,Caregiver or home health aide,3,0.026,0.199
+73,How familiar are you with humanoid robots (robots with a human-like body)?,categorical,40,,,,0.875,I've seen or read about them but have no hands-on experience,35,0.739,0.945
+73,How familiar are you with humanoid robots (robots with a human-like body)?,categorical,40,,,,0.1,I've never heard of them before this survey,4,0.04,0.231
+73,How familiar are you with humanoid robots (robots with a human-like body)?,categorical,40,,,,0.025,I've interacted with one in a public or professional setting,1,0.004,0.129

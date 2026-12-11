@@ -1,0 +1,164 @@
+column,item,type,n,mean,sd,k_4_or_5,prop_4_or_5,level,count,ci95_low,ci95_high
+3,Targeted advertising,rating_1to5,40,3.1,1.15,15,0.375,,,0.242,0.53
+4,Data and identity theft,rating_1to5,40,4.43,0.78,35,0.875,,,0.739,0.945
+5,Embarrassing information getting out onto the web,rating_1to5,40,3.75,1.08,27,0.675,,,0.52,0.799
+6,Discrimination,rating_1to5,40,3.75,1.21,28,0.7,,,0.546,0.819
+7,Surveillance and personal safety threats,rating_1to5,40,4.33,1.02,34,0.85,,,0.709,0.929
+9,Damage or harm caused to valuables,rating_1to5,40,3.55,1.2,22,0.55,,,0.398,0.693
+10,Misplaced or lost items,rating_1to5,40,3.58,1.2,22,0.55,,,0.398,0.693
+11,Health and environmental safety threats,rating_1to5,40,3.43,1.55,23,0.575,,,0.422,0.715
+12,Security or intrusion risk,rating_1to5,40,4.03,1.19,28,0.7,,,0.546,0.819
+13,Harm to vulnerable household members,rating_1to5,40,3.85,1.25,25,0.625,,,0.47,0.758
+15,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I feel uncomfortable with the idea of being watched or recorded in my home.""",categorical,40,,,,0.45,Strongly Agree,18,0.307,0.602
+15,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I feel uncomfortable with the idea of being watched or recorded in my home.""",categorical,40,,,,0.3,Agree,12,0.181,0.454
+15,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I feel uncomfortable with the idea of being watched or recorded in my home.""",categorical,40,,,,0.1,Neutral,4,0.04,0.231
+15,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I feel uncomfortable with the idea of being watched or recorded in my home.""",categorical,40,,,,0.075,Strongly disagree,3,0.026,0.199
+15,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I feel uncomfortable with the idea of being watched or recorded in my home.""",categorical,40,,,,0.075,Disagree,3,0.026,0.199
+15,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I feel uncomfortable with the idea of being watched or recorded in my home.""",categorical,40,,,,0.75,AGREE (any),30,0.598,0.858
+15,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I feel uncomfortable with the idea of being watched or recorded in my home.""",categorical,40,,,,0.15,DISAGREE (any),6,0.071,0.291
+16,"To what extent would this address your concern? ""The robot has a physical camera cover/shutter.""",rating_1to5,34,3.24,1.42,15,0.441,,,0.289,0.605
+17,"To what extent would this address your concern? ""The robot has indicator lights showing when the camera is on.""",rating_1to5,34,3.18,1.24,15,0.441,,,0.289,0.605
+18,"To what extent would this address your concern? ""The robot can be physically stored away when not in use.""",rating_1to5,34,3.38,1.18,19,0.559,,,0.395,0.711
+19,"To what extent would this address your concern? ""The robot is designed so I always know where it is looking.""",rating_1to5,34,2.97,1.36,13,0.382,,,0.239,0.55
+20,"To what extent would this address your concern? ""You'll see a light turn on whenever the camera or microphone is active.""",rating_1to5,34,3.09,1.16,14,0.412,,,0.264,0.578
+21,To what extent would this address your concern? The company publicly commits that the robot is “not a surveillance machine.”,rating_1to5,34,2.26,1.24,6,0.176,,,0.083,0.335
+22,"To what extent would this address your concern? Camera only activates on user command, not passive",rating_1to5,34,3.32,1.43,19,0.559,,,0.395,0.711
+23,To what extent would this address your concern? Let user view real-time camera content,rating_1to5,34,3.29,1.14,15,0.441,,,0.289,0.605
+24,"To what extent would this address your concern? ""A physical, motorized privacy shutter on all cameras that defaults to closed when the robot is not actively performing a task and an audible chime when the shutter opens.""",rating_1to5,34,3.47,1.31,20,0.588,,,0.422,0.736
+26,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that footage or audio recorded in my home could be hacked or leaked.,categorical,40,,,,0.4,Strongly Agree,16,0.263,0.554
+26,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that footage or audio recorded in my home could be hacked or leaked.,categorical,40,,,,0.375,Agree,15,0.242,0.53
+26,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that footage or audio recorded in my home could be hacked or leaked.,categorical,40,,,,0.125,Neutral,5,0.055,0.261
+26,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that footage or audio recorded in my home could be hacked or leaked.,categorical,40,,,,0.05,Disagree,2,0.014,0.165
+26,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that footage or audio recorded in my home could be hacked or leaked.,categorical,40,,,,0.05,Strongly disagree,2,0.014,0.165
+26,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that footage or audio recorded in my home could be hacked or leaked.,categorical,40,,,,0.775,AGREE (any),31,0.625,0.877
+26,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that footage or audio recorded in my home could be hacked or leaked.,categorical,40,,,,0.1,DISAGREE (any),4,0.04,0.231
+27,"To what extent would this address your concern? ""Data is encrypted in storage and in transit, kept in secure cloud systems with strict access controls, and the company holds independent security certifications.""",rating_1to5,36,3.33,1.2,19,0.528,,,0.37,0.68
+28,"To what extent would this address your concern? ""The company clearly and proactively communicates to you which safety measures (encryption, certifications, etc.) are already in place.""",rating_1to5,36,3.25,1.13,19,0.528,,,0.37,0.68
+29,"To what extent would this address your concern? ""A local-only processing option keeps data off the cloud entirely""",rating_1to5,36,3.69,1.24,23,0.639,,,0.476,0.775
+30,"To what extent would this address your concern? ""A transparent dashboard shows exactly what is stored and lets you delete it all with one click.""",rating_1to5,36,3.53,1.42,21,0.583,,,0.422,0.729
+31,"To what extent would this address your concern? ""Firmware (built-in software that controls a device's hardware) is locked to prevent unauthorized modification.""",rating_1to5,36,3.42,1.32,23,0.639,,,0.476,0.775
+33,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the company might sell or share my personal data with third parties.,categorical,40,,,,0.4,Agree,16,0.263,0.554
+33,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the company might sell or share my personal data with third parties.,categorical,40,,,,0.35,Strongly Agree,14,0.221,0.505
+33,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the company might sell or share my personal data with third parties.,categorical,40,,,,0.15,Disagree,6,0.071,0.291
+33,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the company might sell or share my personal data with third parties.,categorical,40,,,,0.1,Neutral,4,0.04,0.231
+33,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the company might sell or share my personal data with third parties.,categorical,40,,,,0.75,AGREE (any),30,0.598,0.858
+33,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the company might sell or share my personal data with third parties.,categorical,40,,,,0.15,DISAGREE (any),6,0.071,0.291
+34,"To what extent would this address your concern? ""The company publicly commits to never selling or monetizing your personal data, using it only to provide the service itself.""",rating_1to5,34,3.09,1.38,14,0.412,,,0.264,0.578
+35,"To what extent would this address your concern? ""Policy discloses how data is used and where it must be stored.""",rating_1to5,34,3.15,1.31,14,0.412,,,0.264,0.578
+36,"To what extent would this address your concern? ""A strict opt-in-only data-sharing policy, explained in plain language, with a ""Data Nutrition Label"" shown on the product and app.""",rating_1to5,34,3.24,1.42,19,0.559,,,0.395,0.711
+38,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel uneasy having an stranger operate a robot in my home.,categorical,40,,,,0.375,Strongly agree,15,0.242,0.53
+38,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel uneasy having an stranger operate a robot in my home.,categorical,40,,,,0.275,Agree,11,0.161,0.428
+38,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel uneasy having an stranger operate a robot in my home.,categorical,40,,,,0.2,Neutral,8,0.105,0.348
+38,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel uneasy having an stranger operate a robot in my home.,categorical,40,,,,0.1,Strongly disagree,4,0.04,0.231
+38,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel uneasy having an stranger operate a robot in my home.,categorical,40,,,,0.05,Disagree,2,0.014,0.165
+38,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel uneasy having an stranger operate a robot in my home.,categorical,40,,,,0.65,AGREE (any),26,0.495,0.779
+38,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel uneasy having an stranger operate a robot in my home.,categorical,40,,,,0.15,DISAGREE (any),6,0.071,0.291
+39,"To what extent would this address your concern? ""Operators complete identity verification, background checks, and confidentiality/security training before working.""",rating_1to5,34,3.5,1.16,18,0.529,,,0.367,0.685
+40,"To what extent would this address your concern? ""Operators complete an NDA (Non-Disclosure Agreement) before working.""",rating_1to5,34,3.29,1.14,17,0.5,,,0.341,0.659
+41,"To what extent would this address your concern? ""A visual indicator shows when a human is actively in control.""",rating_1to5,34,3.38,1.16,18,0.529,,,0.367,0.685
+42,"To what extent would this address your concern? ""Two-factor authentication is required for operators before a session begins.""",rating_1to5,34,3.38,1.3,17,0.5,,,0.341,0.659
+43,"To what extent would this address your concern? ""A verified operator profile (name, photo, rating, tenure) is shown in the app before a session begins.""",rating_1to5,34,3.53,1.33,21,0.618,,,0.45,0.761
+45,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that the robot might expose my sensitive financial documents or valuables.,categorical,40,,,,0.45,Strongly Agree,18,0.307,0.602
+45,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that the robot might expose my sensitive financial documents or valuables.,categorical,40,,,,0.275,Agree,11,0.161,0.428
+45,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that the robot might expose my sensitive financial documents or valuables.,categorical,40,,,,0.175,Neutral,7,0.087,0.32
+45,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that the robot might expose my sensitive financial documents or valuables.,categorical,40,,,,0.05,Strongly disagree,2,0.014,0.165
+45,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that the robot might expose my sensitive financial documents or valuables.,categorical,40,,,,0.05,Disagree,2,0.014,0.165
+45,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that the robot might expose my sensitive financial documents or valuables.,categorical,40,,,,0.725,AGREE (any),29,0.572,0.839
+45,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that the robot might expose my sensitive financial documents or valuables.,categorical,40,,,,0.1,DISAGREE (any),4,0.04,0.231
+46,"To what extent would this address your concern? ""The robot has restricted zones it cannot enter and requires your approval before each session.""",rating_1to5,36,3.83,1.13,28,0.778,,,0.619,0.883
+47,"To what extent would this address your concern? ""The robot has a visible indicator when it is being remotely controlled.""",rating_1to5,36,3.42,1.2,20,0.556,,,0.396,0.705
+48,"To what extent would this address your concern? ""The user should approve before teleoperation.""",rating_1to5,36,3.72,1.28,25,0.694,,,0.531,0.82
+49,"To what extent would this address your concern? ""Sensitive items or documents (e.g., credit cards, bank statements) are automatically detected and blurred/masked out of the video feed before the operator sees it."" [Fig 1: No Filter]",rating_1to5,36,1.81,1.28,5,0.139,,,0.061,0.287
+50,"To what extent would this address your concern? ""Sensitive items or documents (e.g., credit cards, bank statements) are automatically detected and blurred/masked out of the video feed before the operator sees it."" [Fig 2: Blurred]",rating_1to5,36,2.83,1.34,12,0.333,,,0.202,0.497
+51,"To what extent would this address your concern? ""Sensitive items or documents (e.g., credit cards, bank statements) are automatically detected and blurred/masked out of the video feed before the operator sees it."" [Fig 3: Blacked Out]",rating_1to5,36,3.36,1.31,19,0.528,,,0.37,0.68
+52,"To what extent would this address your concern? ""Sensitive items or documents (e.g., credit cards, bank statements) are automatically detected and blurred/masked out of the video feed before the operator sees it."" [Fig 4: Erased]",rating_1to5,36,3.94,1.12,24,0.667,,,0.503,0.798
+54,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel anxious about the possibility of being seen in a private or undressed state.,categorical,40,,,,0.325,Agree,13,0.201,0.48
+54,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel anxious about the possibility of being seen in a private or undressed state.,categorical,40,,,,0.275,Strongly Agree,11,0.161,0.428
+54,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel anxious about the possibility of being seen in a private or undressed state.,categorical,40,,,,0.275,Disagree,11,0.161,0.428
+54,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel anxious about the possibility of being seen in a private or undressed state.,categorical,40,,,,0.1,Neutral,4,0.04,0.231
+54,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel anxious about the possibility of being seen in a private or undressed state.,categorical,40,,,,0.025,Strongly disagree,1,0.004,0.129
+54,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel anxious about the possibility of being seen in a private or undressed state.,categorical,40,,,,0.6,AGREE (any),24,0.446,0.737
+54,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I feel anxious about the possibility of being seen in a private or undressed state.,categorical,40,,,,0.3,DISAGREE (any),12,0.181,0.454
+55,"To what extent would this address your concern? ""Real-time face/body blurring is on by default."" [Fig 1]",rating_1to5,28,1.32,0.72,1,0.036,,,0.006,0.177
+56,"To what extent would this address your concern? ""Real-time face/body blurring is on by default."" [Fig 2]",rating_1to5,28,2.29,1.15,3,0.107,,,0.037,0.272
+57,"To what extent would this address your concern? ""Real-time face/body blurring is on by default."" [Fig 3]",rating_1to5,28,3.0,1.52,13,0.464,,,0.295,0.642
+58,"To what extent would this address your concern? ""Real-time face/body blurring is on by default."" [Fig 4]",rating_1to5,28,3.64,1.45,19,0.679,,,0.493,0.821
+59,"To what extent would this address your concern? ""Audio is muted during teleoperation.""",rating_1to5,28,3.29,1.3,13,0.464,,,0.295,0.642
+60,"To what extent would this address your concern? ""Cameras are fixed at a low angle/resolution to reduce identifiable detail.""",rating_1to5,28,2.75,1.24,9,0.321,,,0.179,0.507
+61,"To what extent would this address your concern? ""You can customize face/body blurring and preview exactly what the operator would see, via the companion app.""",rating_1to5,28,3.61,1.26,17,0.607,,,0.424,0.764
+62,"To what extent would this address your concern? ""A ""Privacy Mode"" button immediately halts all operation, turns off cameras, and returns the robot to its base.""",rating_1to5,28,3.68,1.31,18,0.643,,,0.458,0.793
+64,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the robot might malfunction and cause physical damage or harm.,categorical,40,,,,0.3,Agree,12,0.181,0.454
+64,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the robot might malfunction and cause physical damage or harm.,categorical,40,,,,0.275,Strongly agree,11,0.161,0.428
+64,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the robot might malfunction and cause physical damage or harm.,categorical,40,,,,0.225,Disagree,9,0.123,0.375
+64,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the robot might malfunction and cause physical damage or harm.,categorical,40,,,,0.15,Neutral,6,0.071,0.291
+64,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the robot might malfunction and cause physical damage or harm.,categorical,40,,,,0.05,Strongly disagree,2,0.014,0.165
+64,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the robot might malfunction and cause physical damage or harm.,categorical,40,,,,0.575,AGREE (any),23,0.422,0.715
+64,Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I worry that the robot might malfunction and cause physical damage or harm.,categorical,40,,,,0.275,DISAGREE (any),11,0.161,0.428
+65,"To what extent would this address your concern? ""You can grant or withhold permission for the robot to perform riskier tasks involving expensive or fragile objects.""",rating_1to5,29,3.86,1.13,22,0.759,,,0.579,0.878
+66,"To what extent would this address your concern? ""Redundant collision-avoidance sensors.""",rating_1to5,29,3.41,1.12,16,0.552,,,0.375,0.716
+67,"To what extent would this address your concern? ""A physical emergency stop button.""",rating_1to5,29,3.79,1.24,20,0.69,,,0.508,0.827
+68,"To what extent would this address your concern? ""Liability insurance included with the subscription.""",rating_1to5,29,3.69,1.11,20,0.69,,,0.508,0.827
+70,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I am concerned about the risks the robot might pose to children, elderly members, or pets.""",rating_1to5,40,3.3,1.32,22,0.55,,,0.398,0.693
+71,"To what extent would this address your concern? ""Real-time face blurring is applied by default."" [Fig 1]",rating_1to5,40,1.58,0.98,4,0.1,,,0.04,0.231
+72,"To what extent would this address your concern? ""Real-time face blurring is applied by default."" [Fig 2]",rating_1to5,40,2.6,1.26,9,0.225,,,0.123,0.375
+73,"To what extent would this address your concern? ""Real-time face blurring is applied by default."" [Fig 3]",rating_1to5,40,2.98,1.42,18,0.45,,,0.307,0.602
+74,"To what extent would this address your concern? ""Real-time face blurring is applied by default."" [Fig 4]",rating_1to5,40,3.33,1.47,20,0.5,,,0.352,0.648
+75,"To what extent would this address your concern? ""Real-time body blurring is applied by default."" [Fig 1]",rating_1to5,40,1.58,1.01,4,0.1,,,0.04,0.231
+76,"To what extent would this address your concern? ""Real-time body blurring is applied by default."" [Fig 2]",rating_1to5,40,2.63,1.25,10,0.25,,,0.142,0.402
+77,"To what extent would this address your concern? ""Real-time body blurring is applied by default."" [Fig 3]",rating_1to5,40,2.95,1.3,16,0.4,,,0.263,0.554
+78,"To what extent would this address your concern? ""Real-time body blurring is applied by default."" [Fig 4]",rating_1to5,40,3.33,1.56,22,0.55,,,0.398,0.693
+79,"To what extent would this address your concern? ""A safety boundary/distance ring keeps the robot from coming too close to a person as they move around.""",rating_1to5,40,3.7,1.14,27,0.675,,,0.52,0.799
+80,"To what extent would this address your concern? ""Recognition models for children and pets automatically trigger a safe-distance protocol, slowing movement and disabling teleoperation when they are nearby.""",rating_1to5,40,3.45,1.3,23,0.575,,,0.422,0.715
+82,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I worry that an operator could learn my home's layout and compromise my security.""",categorical,40,,,,0.35,Strongly Agree,14,0.221,0.505
+82,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I worry that an operator could learn my home's layout and compromise my security.""",categorical,40,,,,0.325,Agree,13,0.201,0.48
+82,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I worry that an operator could learn my home's layout and compromise my security.""",categorical,40,,,,0.15,Disagree,6,0.071,0.291
+82,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I worry that an operator could learn my home's layout and compromise my security.""",categorical,40,,,,0.125,Strongly disagree,5,0.055,0.261
+82,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I worry that an operator could learn my home's layout and compromise my security.""",categorical,40,,,,0.05,Neutral,2,0.014,0.165
+82,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I worry that an operator could learn my home's layout and compromise my security.""",categorical,40,,,,0.675,AGREE (any),27,0.52,0.799
+82,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? ""I worry that an operator could learn my home's layout and compromise my security.""",categorical,40,,,,0.275,DISAGREE (any),11,0.161,0.428
+83,"To what extent would this address your concern? ""You can set no-go/out-of-bounds zones the robot cannot enter, and restrict access to unexplored areas during setup.""",rating_1to5,29,3.79,1.29,21,0.724,,,0.543,0.853
+84,"To what extent would this address your concern? ""You manually move the robot to the task location yourself.""",rating_1to5,29,3.31,1.39,16,0.552,,,0.375,0.716
+85,"To what extent would this address your concern? ""The home map stays only on your device, and you control which areas the operator can access before a session starts.""",rating_1to5,29,3.79,1.4,21,0.724,,,0.543,0.853
+87,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that people who visit my home (e.g., guests, family members, service providers) would be uncomfortable with the robot .",categorical,40,,,,0.3,Neutral,12,0.181,0.454
+87,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that people who visit my home (e.g., guests, family members, service providers) would be uncomfortable with the robot .",categorical,40,,,,0.25,Agree,10,0.142,0.402
+87,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that people who visit my home (e.g., guests, family members, service providers) would be uncomfortable with the robot .",categorical,40,,,,0.15,Strongly disagree,6,0.071,0.291
+87,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that people who visit my home (e.g., guests, family members, service providers) would be uncomfortable with the robot .",categorical,40,,,,0.15,Strongly Agree,6,0.071,0.291
+87,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that people who visit my home (e.g., guests, family members, service providers) would be uncomfortable with the robot .",categorical,40,,,,0.15,Disagree,6,0.071,0.291
+87,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that people who visit my home (e.g., guests, family members, service providers) would be uncomfortable with the robot .",categorical,40,,,,0.4,AGREE (any),16,0.263,0.554
+87,"Imagine that you have a remotely teleoperated robot in your home. To what extent would you agree with the following statement? I am concerned that people who visit my home (e.g., guests, family members, service providers) would be uncomfortable with the robot .",categorical,40,,,,0.3,DISAGREE (any),12,0.181,0.454
+88,"To what extent would this address your concern? ""If the robot is working, it leaves when it hears unfamiliar voices.""",rating_1to5,28,2.96,1.1,11,0.393,,,0.236,0.576
+89,"To what extent would this address your concern? ""The robot leaves when it recognizes someone by camera who doesn't want interaction.""",rating_1to5,28,3.18,1.44,16,0.571,,,0.391,0.735
+90,"To what extent would this address your concern? ""The robot leaves when it detects a person who doesn't live in the home.""",rating_1to5,28,2.89,1.37,11,0.393,,,0.236,0.576
+91,"To what extent would this address your concern? ""A friendly, non-threatening design with customizable personalities/voices to make interactions feel more natural.""",rating_1to5,28,3.18,1.28,14,0.5,,,0.326,0.674
+93,Gender,categorical,40,,,,0.525,Female,21,0.375,0.671
+93,Gender,categorical,40,,,,0.475,Male,19,0.329,0.625
+94,Age,categorical,40,,,,0.3,25–34,12,0.181,0.454
+94,Age,categorical,40,,,,0.2,45–54,8,0.105,0.348
+94,Age,categorical,40,,,,0.175,35–44,7,0.087,0.32
+94,Age,categorical,40,,,,0.15,18–24,6,0.071,0.291
+94,Age,categorical,40,,,,0.1,55–64,4,0.04,0.231
+94,Age,categorical,40,,,,0.075,65+,3,0.026,0.199
+95,Which best describes your current living situation?,categorical,40,,,,0.5,I live with a partner or spouse,20,0.352,0.648
+95,Which best describes your current living situation?,categorical,40,,,,0.3,"I live with family (e.g. parents, siblings)",12,0.181,0.454
+95,Which best describes your current living situation?,categorical,40,,,,0.175,I live alone,7,0.087,0.32
+95,Which best describes your current living situation?,categorical,40,,,,0.025,"spouse, two children, father-in-law",1,0.004,0.129
+96,Does your household include any of the following? (select all that apply),categorical,40,,,,0.525,Children under 18,21,0.375,0.671
+96,Does your household include any of the following? (select all that apply),categorical,40,,,,0.325,None of the above,13,0.201,0.48
+96,Does your household include any of the following? (select all that apply),categorical,40,,,,0.2,Elderly individuals (65+),8,0.105,0.348
+96,Does your household include any of the following? (select all that apply),categorical,40,,,,0.05,Someone with a physical or intellectual disability,2,0.014,0.165
+97,How would you describe your overall comfort with technology?,categorical,40,,,,0.575,Comfortable — I use technology regularly without much difficulty,23,0.422,0.715
+97,How would you describe your overall comfort with technology?,categorical,40,,,,0.4,Very comfortable — I'm an early adopter and enjoy learning new technology,16,0.263,0.554
+97,How would you describe your overall comfort with technology?,categorical,40,,,,0.025,Somewhat comfortable — I use common devices but struggle with new ones,1,0.004,0.129
+98,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.7,Smart speaker (e.g. Amazon Alexa,28,0.546,0.819
+98,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.7,Google Home),28,0.546,0.819
+98,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.7,Voice assistant on your phone (e.g. Siri),28,0.546,0.819
+98,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.575,Security camera,23,0.422,0.715
+98,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.3,Robot vacuum (e.g. Roomba),12,0.181,0.454
+98,Do you currently use any of the following in your home? (select all that apply),categorical,40,,,,0.075,None of the above,3,0.026,0.199
+99,Have you ever regularly had any of the following in your home? (select all that apply),categorical,40,,,,0.5,None of the above,20,0.352,0.648
+99,Have you ever regularly had any of the following in your home? (select all that apply),categorical,40,,,,0.4,House cleaner or housekeeper,16,0.263,0.554
+99,Have you ever regularly had any of the following in your home? (select all that apply),categorical,40,,,,0.2,Babysitter or nanny,8,0.105,0.348
+99,Have you ever regularly had any of the following in your home? (select all that apply),categorical,40,,,,0.2,Caregiver or home health aide,8,0.105,0.348
+100,How familiar are you with humanoid robots (robots with a human-like body)?,categorical,40,,,,0.675,I've seen or read about them but have no hands-on experience,27,0.52,0.799
+100,How familiar are you with humanoid robots (robots with a human-like body)?,categorical,40,,,,0.3,I've interacted with one in a public or professional setting,12,0.181,0.454
+100,How familiar are you with humanoid robots (robots with a human-like body)?,categorical,40,,,,0.025,I've never heard of them before this survey,1,0.004,0.129
